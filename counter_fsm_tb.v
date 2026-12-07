@@ -34,8 +34,8 @@ module test;
   
   
     initial begin
-    terminalcnt1 = 9; // initialise terminal count
-    terminalcnt10 = 3; // intialise terminal count
+    terminalcnt1 = 4; // initialise terminal count
+    terminalcnt10 = 5; // intialise terminal count
     en = 0; // initial value
     clk = 0; //initialise clock
     reset = 0; // initialise reset
